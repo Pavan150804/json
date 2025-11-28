@@ -1,0 +1,24 @@
+{
+  "DATA": [
+    {
+      "id": "1",
+      "name": "sai",
+      "branch": "cse"
+    },
+    {
+      "id": "2",
+      "name": "gopi",
+      "branch": "Ai"
+    },
+    {
+      "id": "3",
+      "name": "pavan",
+      "branch": "it"
+    },
+    {
+      "id": "4",
+      "name": "Adhi",
+      "branch": "cse"
+    }
+  ]
+}
